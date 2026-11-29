@@ -20,8 +20,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dashboard",
-  description: "Modern dashboard interface",
+  title: "Orgpg Dashboard",
+  description: "Orgpg modern dashboard interface",
 };
 
 const themeScript = `

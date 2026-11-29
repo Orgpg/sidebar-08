@@ -1,6 +1,6 @@
-# Sidebar-08 Dashboard
+# Orgpg Dashboard
 
-A modern dashboard interface built with [Next.js](https://nextjs.org) (App Router), [Tailwind CSS v4](https://tailwindcss.com), and [shadcn](https://ui.shadcn.com) (`base-nova` style on `@base-ui/react`).
+A modern dashboard interface for **Orgpg**, built with [Next.js](https://nextjs.org) (App Router), [Tailwind CSS v4](https://tailwindcss.com), and [shadcn](https://ui.shadcn.com) (`base-nova` style on `@base-ui/react`) using the `sidebar-08` inset layout.
 
 ## Features
 
@@ -13,7 +13,7 @@ A modern dashboard interface built with [Next.js](https://nextjs.org) (App Route
   - Zero-dependency [`ThemeProvider`](components/theme-provider.tsx) synced with `localStorage` and OS `prefers-color-scheme`
   - Accessible [`ThemeToggle`](components/theme-toggle.tsx) dropdown (`Light`, `Dark`, `System`) in the dashboard header
   - Refined OKLCH color tokens for surfaces, borders, sidebar, and charts in [`app/globals.css`](app/globals.css)
-- **Collapsible Sidebar Layout**: Built with [`AppSidebar`](components/app-sidebar.tsx) and [`app/dashboard/page.tsx`](app/dashboard/page.tsx) (redirected from `/`).
+- **Inset Sidebar Layout**: Built with [`AppSidebar`](components/app-sidebar.tsx), [`NavMain`](components/nav-main.tsx), [`NavProjects`](components/nav-projects.tsx), [`NavSecondary`](components/nav-secondary.tsx), [`NavUser`](components/nav-user.tsx), and [`app/dashboard/page.tsx`](app/dashboard/page.tsx) (redirected from `/`).
 
 ## Getting Started
 
@@ -37,12 +37,16 @@ Open [http://localhost:3000](http://localhost:3000) in your browser (automatical
 
 ```text
 app/
-  dashboard/page.tsx   # Main dashboard page with header & theme toggle
+  dashboard/page.tsx   # Main Orgpg dashboard page with header & theme toggle
   globals.css          # Tailwind v4 theme tokens (light/dark OKLCH & fonts)
   layout.tsx           # Root layout, Google Fonts, and theme initialization
   page.tsx             # Redirects to /dashboard
 components/
-  app-sidebar.tsx      # Main sidebar navigation
+  app-sidebar.tsx      # Main inset sidebar navigation
+  nav-main.tsx         # Collapsible platform navigation links
+  nav-projects.tsx     # Project list with action menu
+  nav-secondary.tsx    # Secondary support & feedback links
+  nav-user.tsx         # Orgpg user profile menu
   theme-provider.tsx   # Client theme state & system preference sync
   theme-toggle.tsx     # Light / Dark / System switcher menu
   ui/                  # Base UI + shadcn primitives

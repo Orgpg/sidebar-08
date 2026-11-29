@@ -19,7 +19,7 @@ import { TerminalSquareIcon, BotIcon, BookOpenIcon, Settings2Icon, LifeBuoyIcon,
 
 const data = {
   user: {
-    name: "shadcn",
+    name: "Orgpg",
     email: "m@example.com",
     avatar: "/avatars/shadcn.jpg",
   },
